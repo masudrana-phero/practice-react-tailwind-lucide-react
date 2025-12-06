@@ -26,6 +26,11 @@ const links = [
     name: "Contact",
     path: "/contact",
   },
+  {
+    id: 5,
+    name: "Employe Contact",
+    path: "/contact",
+  },
 ];
 
 const NavBar = () => {
